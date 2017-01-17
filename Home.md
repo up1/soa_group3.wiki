@@ -1,3 +1,3 @@
 #Welcome to the soa_group3 wiki!
 
-[LinkBytae](Watthakorn)
+[To Watthakorn](Watthakorn)
