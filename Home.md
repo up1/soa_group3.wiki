@@ -1,3 +1,3 @@
 #Welcome to the soa_group3 wiki!
 
-[Link to Watthakorn](Watthakorn)
+[LinkBytae](https://github.com/up1/soa_group3/wiki/HomebyTae)
