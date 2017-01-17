@@ -4,6 +4,7 @@
 - extract file
 
 + open cmd and set
+
 > + set MAVEN_HOME=D:\soa\apache-maven-3.3.9 (or folder path)
 > + set PATH=.;%MAVEN_HOME%\bin;%PATH%
 
