@@ -1,1 +1,1 @@
-[Home](Home) | [Set Java home] | [Watthakorn](Watthakorn)
+[Home](Home) | [Set Java home](HomebyTae) | [Watthakorn](Watthakorn)
