@@ -1,1 +1,1 @@
-[Home](Home) | [Set Java home](HomebyTae) | [Watthakorn](Watthakorn)
+[Home](Home) | [Set Java home](HomebyTae) | [Set up maven](Set up apache maven)
