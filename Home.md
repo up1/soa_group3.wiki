@@ -6,10 +6,3 @@
 
 
 
-
-
-
-
-
-
-[To Watthakorn](Watthakorn)
