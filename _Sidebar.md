@@ -3,4 +3,4 @@
  + [Set up maven](Set up apache maven)
  + [Maven Build](Maven Build)
 
-+ Test
++ [Project](project)
