@@ -6,7 +6,7 @@ Set Java Complier and Maven in one-click by Tae [Download](https://raw.githubuse
 
 + [Set Java home](Set up Javac)
 + [Set up maven](Set up apache maven)
-+ [Build maven](Build Maven)
++ [Maven Build](Maven Build)
 
 
 
