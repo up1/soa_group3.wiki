@@ -7,7 +7,6 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 + [Set up maven](Set up apache maven)
 + [Maven Build](Maven Build)
 
-+ [Project](project)
 
 
 
