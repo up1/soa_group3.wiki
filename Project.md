@@ -25,16 +25,16 @@
 
 ###UI
 + หน้าแรก
-![image1](https://github.com/up1/soa_group3/blob/master/1.png)
+![image1](https://github.com/up1/soa_group3/blob/master/image/1.png)
 
 + กดจองสนาม
-![image2](https://github.com/up1/soa_group3/blob/master/2.png)
+![image2](https://github.com/up1/soa_group3/blob/master/image/2.png)
 
 + หน้าจองสนาม
-![image3](https://github.com/up1/soa_group3/blob/master/3.png)
+![image3](https://github.com/up1/soa_group3/blob/master/image/3.png)
 
 + ยืนยันการจอง
-![image4](https://github.com/up1/soa_group3/blob/master/4.png)
+![image4](https://github.com/up1/soa_group3/blob/master/image/4.png)
 
 + ประวัติการจอง
-![image5](https://github.com/up1/soa_group3/blob/master/5.png)
+![image5](https://github.com/up1/soa_group3/blob/master/image/5.png)
