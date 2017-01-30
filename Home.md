@@ -9,7 +9,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 
 ###Application
 
-- [วิธีติดตั้ง user-service](Install - User Service)
+- [วิธีติดตั้ง user-service](Install User Service)
 
 
 
