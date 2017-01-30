@@ -6,11 +6,11 @@
 > กรณีที่ไม่มี ฐานข้อมูล demo ให้ทำการ สร้างโดยพิมพ์ "CREATE DATABASE demo;"
 
 - พิมพ์ "use demo;" เพื่อทำการใช้ฐานข้อมูล demo
-- พิมพ์ "show tables;" เพื่อดูว่า มีฐานข้อมูล Users อยู่รึเปล่า
+- พิมพ์ "show tables;" เพื่อดูว่า มีฐานข้อมูล users อยู่รึเปล่า
 
 > กรณีที่มีให้พิมพ์ "desc users;" เพื่อดูโครงสร้างของ table
 
 >- ถ้าไม่มี column (id,fistname,lastname) 
 >- * พิมพ์ "drop table users;"
 
->- * หรือ
+>- * หรือ "ALTER TABLE users ADD id int(11);"
