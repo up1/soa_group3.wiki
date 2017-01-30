@@ -20,12 +20,27 @@
 
 - ทำการเพิ่มข้อมูลลงในฐานข้อมูล
 
->  insert into users values(1,'aa','bb');
->  insert into users values(2,'aa','bb');
->  insert into users values(3,'aa','bb');
->  insert into users values(4,'aa','bb');
->  insert into users values(5,'aa','bb');
->  insert into users values(6,'aa','bb');
+>  insert into users values(1,'aa','bb');insert into users values(2,'aa','bb');
+
+>  insert into users values(3,'aa','bb');insert into users values(4,'aa','bb');
+
+>  insert into users values(5,'aa','bb');insert into users values(6,'aa','bb');
+
+>  insert into users values(7,'aa','bb');insert into users values(8,'aa','bb');
+
+>  insert into users values(9,'aa','bb');insert into users values(10,'aa','bb');
+
+>  insert into users values(11,'aa','bb');insert into users values(12,'aa','bb');
+
+>  insert into users values(13,'aa','bb');insert into users values(14,'aa','bb');
+
+>  insert into users values(15,'aa','bb');insert into users values(16,'aa','bb');
+
+>  insert into users values(17,'aa','bb');insert into users values(18,'aa','bb');
+
+>  insert into users values(19,'aa','bb');insert into users values(20,'aa','bb');
+
+> select * from users;
 
 
 *** เสร็จสิ้นการเตรียมฐานข้อมูลสำหรับ user-service ***
