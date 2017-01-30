@@ -9,7 +9,6 @@
 - พิมพ์ "show tables;" เพื่อดูว่า มีฐานข้อมูล Users อยู่รึเปล่า
 
 >- กรณีที่มีให้พิมพ์ "desc users;" เพื่อดูโครงสร้างของ table
-
 >- + ถ้าไม่มี column (id,fistname,lastname) 
 >- * พิมพ์ "drop table users;"
 >- * หรือ
