@@ -19,6 +19,7 @@
 >- พิมพ์ "CREATE TABLE users (id int(11), firstname varchar(20), lastname varchar(20));"
 
 - ทำการเพิ่มข้อมูลลงในฐานข้อมูล
+
 >  insert into users values(1,'aa','bb');
 >  insert into users values(2,'aa','bb');
 >  insert into users values(3,'aa','bb');
