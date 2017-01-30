@@ -3,13 +3,14 @@
 - เข้า mysql ผ่าน cmd (username = root, password = root/123456)
 - เมื่อเข้า mysql ได้แล้ว ให้พิมพ์ "show databases;" เพื่อตรวจสอบว่ามีฐาน ข้อมูล ที่ชื่อ demo อยู่ไหม
 
->- กรณีที่ไม่มี ฐานข้อมูล demo ให้ทำการ สร้างโดยพิมพ์ "CREATE DATABASE demo;"
+> กรณีที่ไม่มี ฐานข้อมูล demo ให้ทำการ สร้างโดยพิมพ์ "CREATE DATABASE demo;"
 
 - พิมพ์ "use demo;" เพื่อทำการใช้ฐานข้อมูล demo
 - พิมพ์ "show tables;" เพื่อดูว่า มีฐานข้อมูล Users อยู่รึเปล่า
 
->- กรณีที่มีให้พิมพ์ "desc users;" เพื่อดูโครงสร้างของ table
+> กรณีที่มีให้พิมพ์ "desc users;" เพื่อดูโครงสร้างของ table
 
->- + ถ้าไม่มี column (id,fistname,lastname) 
->* + - พิมพ์ "drop table users;"
->* + - หรือ
+>- ถ้าไม่มี column (id,fistname,lastname) 
+
+>* + พิมพ์ "drop table users;"
+>* + หรือ
