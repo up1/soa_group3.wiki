@@ -12,5 +12,6 @@
 
 >- + ถ้าไม่มี column (id,fistname,lastname) 
 
+
 >- + * พิมพ์ "drop table users;"
 >- + * หรือ
