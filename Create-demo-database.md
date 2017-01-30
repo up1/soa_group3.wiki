@@ -11,6 +11,10 @@
 > กรณีที่มีให้พิมพ์ "desc users;" เพื่อดูโครงสร้างของ table
 
 >- ถ้าไม่มี column (id,fistname,lastname) 
->- * พิมพ์ "drop table users;"
+>- * พิมพ์ "drop table users;" *แล้วไป กรณีไม่มีฐานข้อมูล users
 
->- * หรือ "ALTER TABLE users ADD id int(11);"
+>- * หรือ "ALTER TABLE users ADD COLUMN (id int(11), firstname varchar(20), lastname varchar(20));"
+
+> กรณีไม่มีฐานข้อมูล users
+>- พิมพ์ "CREATE TABLE users (id int(11), firstname varchar(20), lastname varchar(20));"
+
