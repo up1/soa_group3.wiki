@@ -35,7 +35,7 @@
 
 5. ใช้คำสั่ง `mvn clean package` เพื่อทำการ Build Project
 
-6. ไฟล์ที่ได้จากการ Build จะอยู่ที่ `Directory target/`
+6. ไฟล์ที่ได้จากการ Build จะอยู่ที่ Directory `target/`
 
 7. ใช้คำสั่ง `java -jar ./target/user-service.jar` เพื่อรันตัวระบบขึ้นมา
 
