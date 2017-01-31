@@ -12,7 +12,9 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 - [วิธีติดตั้ง user-service](Clone from demo service repo, config and run)
 
 
-https://golang.org/ >> document >> Getting Started >> Download Go >> install
+### Go Lang
+
+- [go lang](Go Lang)
 
 
 
