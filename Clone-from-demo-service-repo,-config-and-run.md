@@ -36,3 +36,9 @@
 5. ใช้คำสั่ง `mvn clean package` เพื่อทำการ Build Project
 
 6. ไฟล์ที่ได้จากการ Build จะอยู่ที่ Directory /target/
+
+7. ใช้คำสั่ง `java -jar ./target/user-service.jar`
+
+8. เปิดเว็บบราวเซอร์ไปที่ URL 'http://localhost:9001/users' (ค่าเริ่มต้น page=1, item_per_page=10)
+
+9. ทำการเปลี่ยนพารามิเตอร์ page,item_per_page ที่ URL เช่น 'http://localhost:9001/users?page=2&item_per_page=5'
