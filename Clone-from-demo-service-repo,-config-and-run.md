@@ -1,5 +1,7 @@
 ## ขั้นตอนการติดตั้งและตั้งค่า user-service
 
+[ขั้นตอนการเตรียมฐานข้อมูล demo](Create demo database)
+
 1. Clone Project จาก Repository "demo-service" ด้วยคำสั่ง
 
     `git clone https://github.com/up1/demo-service.git`
