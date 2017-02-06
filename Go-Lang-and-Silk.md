@@ -22,6 +22,4 @@
 
 5. ทำการตั้งค่า Gopath ไปที่ workspace ที่ใช้ทำงาน พิมพ์ "set gopath=**[path floder workspace]**"
 
-*****
-
 6. ทำการติดตั้ง silk พิมพ์ "go get githup.com/matryer/silk"
