@@ -6,17 +6,17 @@
 
 3. ทำการตั้งค่า git path โดย
 
-> เปิด cmd พิมพ์ "set path=.;**[path floder ที่ ลง Git]**\bin;%path%
+    > เปิด cmd พิมพ์ "set path=.;**[path floder ที่ ลง Git]**\bin;%path%
 
-> หรือ
+    > หรือ
 
-> * ไปที่ Control Panel\System and Security\System
+    > * ไปที่ Control Panel\System and Security\System
 
-> * click "Advanced system settings"
+    > * click "Advanced system settings"
 
-> * tab Advanced click "Environment Variables..."
+    > * tab Advanced click "Environment Variables..."
 
-> * at System variables find "Path" and click edit type ".;**[path floder ที่ ลง Git]**\bin;%path%" at the end 
+    > * at System variables find "Path" and click edit type ".;**[path floder ที่ ลง Git]**\bin;%path%" at the end 
 
 4. เปิด cmd
 
