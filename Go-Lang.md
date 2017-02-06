@@ -10,15 +10,13 @@
 
 > หรือ
 
-> * go to Control Panel\System and Security\System
+> * ไปที่ Control Panel\System and Security\System
 
-> * click Advanced system settings
+> * click "Advanced system settings"
 
-> * tab Advanced click Environment Variables...
+> * tab Advanced click "Environment Variables..."
 
-> * System variables click New...
-
-> * System variables find Path and edit type ".**[floder ที่ ลง Git]**\bin;%path%" at the end 
+> * at System variables find "Path" and click edit type ".**[floder ที่ ลง Git]**\bin;%path%" at the end 
 
 
 https://golang.org/ >> document >> Getting Started >> Download Go >> install >> set git path >>cmd set gopath="..." >> cmd go get githup.com/matryer/silk
