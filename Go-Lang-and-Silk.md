@@ -1,4 +1,4 @@
-###Install Go Lang
+###Install Go Lang and Silk
 
 1. ดาว์นโหลด Go Lang ที่ https://golang.org/dl/ 
 
