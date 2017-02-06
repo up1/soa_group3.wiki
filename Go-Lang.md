@@ -6,7 +6,7 @@
 
 3. ทำการตั้งค่า git path โดย
 
-> เปิด cmd พิมพ์ "set path=.**[floder ที่ ลง Git]**\bin;%path%
+> เปิด cmd พิมพ์ "set path=.;**[path floder ที่ ลง Git]**\bin;%path%
 
 > หรือ
 
@@ -16,7 +16,10 @@
 
 > * tab Advanced click "Environment Variables..."
 
-> * at System variables find "Path" and click edit type ".**[floder ที่ ลง Git]**\bin;%path%" at the end 
+> * at System variables find "Path" and click edit type ".;**[path floder ที่ ลง Git]**\bin;%path%" at the end 
 
+4. เปิด cmd
 
-https://golang.org/ >> document >> Getting Started >> Download Go >> install >> set git path >>cmd set gopath="..." >> cmd go get githup.com/matryer/silk
+5. ทำการตั้งค่า Gopath ไปที่ workspace ที่ใช้ทำงาน พิมพ์ "set gopath=**[path floder workspace]**"
+
+6. พิมพ์ "go get githup.com/matryer/silk"
