@@ -14,7 +14,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 
 ### Go Lang
 
-- [วิธีติดตั้ง Go Lang](Go Lang)
+- [วิธีติดตั้ง Go Lang และ Silk](Go Lang and Silk)
 
 
 
