@@ -23,6 +23,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 - [Identify the resources]()
 - [Design the media types]() 
 - [Service design blueprint]()
+- [Slide Present PDF]()
 
 
 
