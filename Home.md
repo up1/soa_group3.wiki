@@ -18,7 +18,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 
 ### Day 5
 
-- [List of Requirement](Football Stadium Reservation Requirement)
+- [List of Requirements](Football Stadium Reservation Requirements)
 
 
 
