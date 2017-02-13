@@ -4,9 +4,9 @@
  + [Maven Build](Maven Build)
 
 + [Project](project)
- - [List of Requirements](Football Stadium Reservation Requirements)
- - [Identify the state transitions]()
- - [Identify the resources](Identify the resources)
- - [Design the media types]() 
+ - [Requirements](Football Stadium Reservation Requirements)
+ - [State transitions]()
+ - [Resources](Identify the resources)
+ - [Media types]() 
  - [Service design blueprint]()
 
