@@ -1,6 +1,6 @@
 ### List of Requirements
 
-* - login
+- login
 
 + **ลูกค้า**
  - Register
