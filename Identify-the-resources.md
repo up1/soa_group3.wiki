@@ -21,13 +21,18 @@
 ### /manage/create
 Resource|Method|Description
 --- | --- | ---
-/manage/create| get | ใส่ข้อมูลสนาม
-/manage/create| post | สร้างสร้างที่สามารถจองได้
+/manage/create| post | สร้างสนามที่สามารถจองได้
 
 ### /manage/edit
+Resource|Method|Description
+--- | --- | ---
+/manage/edit| put | แก้ไขข้อมูลสนาม
+/manage/edit| delete | ลบสนาม
 
 
 ### /manage/reserv
+Resource|Method|Description
+--- | --- | ---
 
 
 
