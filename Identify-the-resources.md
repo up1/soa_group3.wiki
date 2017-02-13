@@ -41,7 +41,8 @@ Resource|Method|Description
 ### /manage/reserve
 Resource|Method|Description
 --- | --- | ---
-/manage/reserve|?|?
+/manage/reserve|put|อัพเดทสถานะการจองของ
+/manage/reserve|delete|ยกเลิกการจอง
 
 ### /manage/news
 Resource|Method|Description
