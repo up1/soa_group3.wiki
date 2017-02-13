@@ -41,7 +41,7 @@
         "field_no": "5",
         "date": "30-02-2017",
         "start_time": "18:00",
-        "end_time": "20:00",
+        "end_time": "20:00"
     },
     {
         "id": "2",
@@ -49,7 +49,7 @@
         "field_no": "14",
         "date": "05-03-2017",
         "start_time": "17:00",
-        "end_time": "22:00",
+        "end_time": "22:00"
     }
 ]
 ```
@@ -61,6 +61,32 @@
     "id": "1",
     "date": "30-02-2017",
     "start_time": "18:00",
-    "end_time": "20:00",
+    "end_time": "20:00"
+}
+```
+
+# **Management**
+## /manage/create
+```json
+{
+    "field_no": "5",
+    "stadium_name": "Army Stadium 1",
+    "area": "Lat Krabang",
+    "city": "Bangkok",
+    "open_time": "10:00",
+    "close_time": "00:00"
+}
+```
+
+# **Admin**
+## /admin/{ID}
+```json
+{
+    "id": "1",
+    "user_name": "ArmyStadium",
+    "stadium_name": "Army Stadium",
+    "admin_name": "Prayuth Chan-O-Cha",
+    "email": "example@footballsystem.com",
+    "profile_picture": "path/to/picture",
 }
 ```
