@@ -67,14 +67,37 @@
 
 # **Management**
 ## /manage/create
+## /manage/edit
 ```json
 {
     "field_no": "5",
-    "stadium_name": "Army Stadium 1",
-    "area": "Lat Krabang",
-    "city": "Bangkok",
-    "open_time": "10:00",
-    "close_time": "00:00"
+    "stadium_name": "Army Stadium',
+    "field_name": "Army Stadium 1",
+    "size": "medium",
+}
+```
+## /manage/reserve
+```json
+{
+    "id": "1",
+    "stadium_name": "Army Stadium",
+    "field_name": "Army Stadium 1",
+    "field_no": "5",
+    "date": "30-02-2017",
+    "start_time": "18:00",
+    "end_time": "20:00",
+    "status": "Confirm|Cancle"
+}
+```
+## /manage/news
+```json
+{
+    "id": "1",
+    "user_name": "ArmyStadium",
+    "stadium_name": "Army Stadium",
+    "profile_picture": "path/to/picture",
+    "cover_pic": "path/to/picture",
+    "description": "details",
 }
 ```
 
