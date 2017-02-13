@@ -38,6 +38,7 @@
     {
         "id": "1",
         "stadium_name": "Army Stadium",
+        "field_no": "5",
         "date": "30-02-2017",
         "start_time": "18:00",
         "end_time": "20:00",
@@ -45,9 +46,21 @@
     {
         "id": "2",
         "stadium_name": "Burirum Stadium",
+        "field_no": "14",
         "date": "05-03-2017",
         "start_time": "17:00",
         "end_time": "22:00",
     }
 ]
+```
+## /reserve/{FieldNo}/{ID}
+```json
+{
+    "field_no": "5",
+    "stadium_name": "Army Stadium",
+    "id": "1",
+    "date": "30-02-2017",
+    "start_time": "18:00",
+    "end_time": "20:00",
+}
 ```
