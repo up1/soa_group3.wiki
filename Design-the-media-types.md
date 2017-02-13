@@ -85,8 +85,7 @@
 ```
 
 # **Management**
-## /manage/create
-## /manage/edit
+## /manage/create and /manage/edit
 ```json
 {
     "field_no": "5",
