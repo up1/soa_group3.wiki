@@ -1,21 +1,29 @@
 # Authentication
+### /auth
+Resource|Method|Description
+--- | --- | ---
+/auth| post | login ด้วย idและ password
 
-
-
-
-
+### /auth/regis
+Resource|Method|Description
+--- | --- | ---
+/auth/regis| post | สร้างuserในฐานข้อมูล
 
 # User
-
-
-
-
+### /user
+Resource|Method|Description
+--- | --- | ---
+/user/{ID}| get | getข้อมูลuserจากid
+/user| put | แก้ไขข้อมูลuserที่กำลังใช้งาน
 
 # Reservation
-
-
-
-
+### /reserve/
+Resource|Method|Description
+--- | --- | ---
+/reserve/{ID}| get | listของสนามที่จองของuser
+/reserve/{FieldNo}/{ID}| post | สร้างการจองสนาม 
+/reserve/{FieldNo}/{ID}| put | แก้ไขการจองสนาม
+/reserve/{FieldNo}/{ID}| delete | ลบการจองสนาม
 
 #Management
 ### /manage/create
@@ -30,18 +38,21 @@ Resource|Method|Description
 /manage/edit| delete | ลบสนาม
 
 
-### /manage/reserv
+### /manage/reserve
 Resource|Method|Description
 --- | --- | ---
+/manage/reserve|?|?
 
-
-
-
+### /manage/news
+Resource|Method|Description
+--- | --- | ---
+/manage/news|put|แก้ไขป้ายประกาศ
+/manage/news|post|สร้างป้ายประกาศ
+/manage/news|delete|ลบป้ายประกาศ
 
 #Admin
-
-
-
-
-
-#News
+### /admin
+Resource|Method|Description
+--- | --- | ---
+/admin/{ID}| get | get listข้อมูลadmin
+/admin/{ID}| put | แก้ไขข้อมูล admin
