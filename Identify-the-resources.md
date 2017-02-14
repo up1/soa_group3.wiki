@@ -20,7 +20,8 @@ Resource|Method|Description
 ### /reserve
 Resource|Method|Description
 --- | --- | ---
-/reserve| get | listของสนาม
+/reserve | get | listของสนาม
+/reserve/{ID}| get | listของสนามที่userจอง
 /reserve/{FieldNo}/{ID}| post | สร้างการจองสนาม 
 /reserve/{FieldNo}/{ID}| put | แก้ไขการจองสนาม
 /reserve/{FieldNo}/{ID}| delete | ลบการจองสนาม
