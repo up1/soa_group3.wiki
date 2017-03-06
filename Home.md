@@ -28,7 +28,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 ### Day 6
 
 - [Start web application with Spring-Boot](Start web app)
-- [Cross Origin RS คือ](CORS)
+- [Cross Origin Resource Sharing (CORS)](CORS)
 
 [งาน](test)
 
