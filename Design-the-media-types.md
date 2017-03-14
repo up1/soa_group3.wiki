@@ -40,10 +40,10 @@
 {
     "id": "1",
     "user_name": "ArmyStadium",
-    "name": "Prayuth Chan-O-Cha",
+    "fullname": "Prayuth Chan-O-Cha",
     "email": "example@footballsystem.com",
     "profile_picture": "path/to/picture",
-    "type": "manager"
+    "user_type": "manager"
 }
 ```
 
