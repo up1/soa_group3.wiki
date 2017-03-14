@@ -17,14 +17,14 @@ Resource|Method|Description
 /user| put | แก้ไขข้อมูลuserที่กำลังใช้งาน
 
 # Reservation
-### /reserve
+### /reserv
 Resource|Method|Description
 --- | --- | ---
-/reserve | get | listของสนาม
-/reserve/{ID}| get | listของสนามที่userจอง
-/reserve/{FieldNo}/{ID}| post | สร้างการจองสนาม 
-/reserve/{FieldNo}/{ID}| put | แก้ไขการจองสนาม
-/reserve/{FieldNo}/{ID}| delete | ลบการจองสนาม
+/reserv | get | listของสนาม
+/reserv/{ID}| get | listของสนามที่userจอง
+/reserv/{FieldNo}/{ID}| post | สร้างการจองสนาม 
+/reserv/{FieldNo}/{ID}| put | แก้ไขการจองสนาม
+/reserv/{FieldNo}/{ID}| delete | ลบการจองสนาม
 
 #Management
 ### /manage/create
