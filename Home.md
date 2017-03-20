@@ -5,7 +5,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 
 + [Set Java home](https://github.com/up1/soa_group3/wiki/Set-up-Javac)
 + [Set up maven](https://github.com/up1/soa_group3/wiki/Set-up-apache-maven)
-+ [Maven Build](https://github.com/up1/soa_group3/wiki/MavenBuild)
++ [Maven Build](https://github.com/up1/soa_group3/wiki/Maven-Build)
 
 ###Application
 
