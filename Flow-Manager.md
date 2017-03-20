@@ -14,4 +14,4 @@
 ![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/5_Manager_cancel_book.jpg)
 
 # Manage Account
-![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/6_Manager_manage.jpg)
+![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/Manager_manage.jpg)
