@@ -9,8 +9,8 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 
 ###Application
 
-- [วิธีติดตั้ง user-service](https://github.com/up1/soa_group3/wiki/User-service)
-
+- [วิธีติดตั้ง user-service](https://github.com/up1/soa_group3/wiki/Clone-from-demo-service-repo,-config-and-run)
+- [การสร้าง ฐานข้อมูล demo สำหรับ user-service ด้วย CMD](https://github.com/up1/soa_group3/wiki/Create-demo-database)
 
 ### Go Lang
 
