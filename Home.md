@@ -1,4 +1,4 @@
-#Welcome to the soa_group3 wiki!
+# Welcome to the soa_group3 wiki!
 [Project Description](Project)
 
 Set Java Complier and Maven in one-click [Download](https://raw.githubusercontent.com/Doiinn/Set-Java-and-Maven-path-script/master/java_maven_setpath.bat)
@@ -7,7 +7,7 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 + [Set up maven](https://github.com/up1/soa_group3/wiki/Set-up-apache-maven)
 + [Maven Build](https://github.com/up1/soa_group3/wiki/Maven-Build)
 
-###Application
+### Application
 
 - [วิธีติดตั้ง user-service](https://github.com/up1/soa_group3/wiki/Clone-from-demo-service-repo,-config-and-run)
 - [การสร้าง ฐานข้อมูล demo สำหรับ user-service ด้วย CMD](https://github.com/up1/soa_group3/wiki/Create-demo-database)
