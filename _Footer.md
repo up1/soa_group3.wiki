@@ -1,1 +1,1 @@
-[Home](Home) | [Set Java home](Set up Javac) | [Set up maven](Set up apache maven) | [Maven Build](Maven Build) | [Project](Project)
+[Home](Home) | [Set Java home](https://github.com/up1/soa_group3/wiki/Set-up-Javac) | [Set up maven](https://github.com/up1/soa_group3/wiki/Set-up-apache-maven) | [Maven Build](https://github.com/up1/soa_group3/wiki/Maven-Build) | [Project](Project)
