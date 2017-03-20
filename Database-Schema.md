@@ -3,18 +3,14 @@
 Field | Type
 --- | ---
 **user_id** | int
+user_fullname| varchar
+user_email|varchar
+user_address| varchar
+user_picture| BLOB
 username| varchar
 password| varchar
 role| varcher
 
-## Table:PROFILE
-Field | Type
---- | ---
-**user_id** | int
-user_fullname| varchar
-user_address| varchar
-user_picture| BLOB
-user_email|varchar
 # DB:FIELD
 ## Table:FIELD
 Field | Type
