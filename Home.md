@@ -3,35 +3,35 @@
 
 Set Java Complier and Maven in one-click [Download](https://raw.githubusercontent.com/Doiinn/Set-Java-and-Maven-path-script/master/java_maven_setpath.bat)
 
-+ [Set Java home](https://github.com/up1/soa_group3/wiki/Javac)
-+ [Set up maven](https://github.com/up1/soa_group3/wiki/apachemaven)
++ [Set Java home](https://github.com/up1/soa_group3/wiki/Set-up-Javac)
++ [Set up maven](https://github.com/up1/soa_group3/wiki/Set-up-apache-maven)
 + [Maven Build](https://github.com/up1/soa_group3/wiki/MavenBuild)
 
 ###Application
 
-- [วิธีติดตั้ง user-service](https://github.com/up1/soa_group3/wiki/install)
+- [วิธีติดตั้ง user-service](https://github.com/up1/soa_group3/wiki/User-service)
 
 
 ### Go Lang
 
-- [วิธีติดตั้ง Go Lang และ Silk](https://github.com/up1/soa_group3/wiki/golangsilk)
+- [วิธีติดตั้ง Go Lang และ Silk](https://github.com/up1/soa_group3/wiki/Go-Lang-and-Silk)
 
 ### Day 5
 
-- [List of Requirements](https://github.com/up1/soa_group3/wiki/requirement)
-- [Identify the state transitions](https://github.com/up1/soa_group3/wiki/transition)
-- [Identify the resources](https://github.com/up1/soa_group3/wiki/resource)
-- [Design the media types](https://github.com/up1/soa_group3/wiki/mediatype) 
-- [Service design blueprint](https://github.com/up1/soa_group3/wiki/blueprint)
+- [List of Requirements](https://github.com/up1/soa_group3/wiki/Football-Stadium-Reservation-Requirements)
+- [Identify the state transitions](https://github.com/up1/soa_group3/wiki/Identify-the-state-transitions)
+- [Identify the resources](https://github.com/up1/soa_group3/wiki/Identify-the-resources)
+- [Design the media types](https://github.com/up1/soa_group3/wiki/Design-the-media-types) 
+- [Service design blueprint](https://github.com/up1/soa_group3/wiki/Service-design-blueprint)
 - [Slide Present PDF](https://kmitlthailand-my.sharepoint.com/personal/57070106_kmitl_ac_th/_layouts/15/guestaccess.aspx?docid=1ec2dca0ce101413c9b97d1dff0bdb404&authkey=AUNCB622-1uevMhbpRruARg)
 
 ### Day 6
 
-- [Start web application with Spring-Boot](https://github.com/up1/soa_group3/wiki/startwebapp)
+- [Start web application with Spring-Boot](https://github.com/up1/soa_group3/wiki/Start-web-app)
 - [Cross Origin Resource Sharing (CORS)](CORS)
 
 [งาน](test)
 ###[GitHub Student Developer Pack](https://github.com/up1/soa_group3/wiki/githubstudent)
-- [Flow Blueprint](https://github.com/up1/soa_group3/wiki/flowblueprint)
+- [Flow Blueprint](https://github.com/up1/soa_group3/wiki/Flow-Blueprint)
 
 
