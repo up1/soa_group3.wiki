@@ -15,3 +15,6 @@
 
 # Manage Account
 ![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/Manager_manage.jpg)
+
+# View History
+![](https://github.com/up1/soa_group3/blob/master/image/manager_blueprint/Manager_history.jpg)
