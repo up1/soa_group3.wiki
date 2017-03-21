@@ -8,7 +8,6 @@
 ![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/3_User_check_cancel.jpg)
 
 # View Booked History
-![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/4_User_history_book.jpg)
-
+![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/User_history_book.jpg)
 # Manage Account
 ![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/5_User_manage.jpg)
