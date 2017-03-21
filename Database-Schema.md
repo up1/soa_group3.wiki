@@ -6,10 +6,10 @@ Field | Type
 user_fullname| varchar
 user_email|varchar
 user_address| varchar
-user_picture| BLOB
+user_picture| varchar
 username| varchar
 password| varchar
-role| varcher
+role| enum
 
 # DB:FIELD
 ## Table:FIELD
@@ -23,9 +23,9 @@ location| varchar
 email| varchar
 website| varchar
 detail| varchar
-img| BLOB
-start_time| int
-end_time| int
+image| varchar
+start_time| datetime
+end_time| datetime
 username| varchar
 ## Table:FIELD_EXTEND
 Field | Type
@@ -34,7 +34,7 @@ Field | Type
 field_id| int
 fieldex_name| varchar
 rent| int
-img| BLOB
+image| varchar
 size| varchar
 floor| varchar
 # DB:RESERV
@@ -45,8 +45,8 @@ reserv_id | int
 reserv_user| varchar
 reserv_field_id| int
 reserv_ex_id| int
-reserv_time| int
-reserv_date| varchar
+reserv_time| timestamp
+reserv_date| datetime
 reserv_status| varchar
 
 
