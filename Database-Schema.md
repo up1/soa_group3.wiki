@@ -49,6 +49,7 @@ reserv_time| timestamp
 reserv_date| datetime
 reserv_status| varchar
 
-
+# File Storage:Picture
+Picture | Path
 
  
