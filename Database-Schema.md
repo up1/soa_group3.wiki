@@ -50,6 +50,8 @@ reserv_date| datetime
 reserv_status| varchar
 
 # File Storage:Picture
+Field | Type
+--- | ---
 Picture | Path
 
  
