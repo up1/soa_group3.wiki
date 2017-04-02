@@ -45,8 +45,8 @@ reserv_id | int
 reserv_user| varchar
 reserv_field_id| int
 reserv_ex_id| int
-reserv_time| timestamp
-reserv_date| datetime
+reserv_time| int
+reserv_date| date
 reserv_status| varchar
 
 # File Storage:Picture
