@@ -30,13 +30,13 @@ username| varchar(100)
 ## Table:FIELD_EXTEND
 Field | Type
 --- | ---
-**ex_id** | int
-field_id| int
-fieldex_name| varchar
-rent| int
-image| varchar
-size| varchar
-floor| varchar
+**ex_id** | int(11)
+field_id| int(11)
+fieldex_name| varchar(45)
+rent| int(11)
+image| varchar(400)
+size| varchar(45)
+floor| varchar(45)
 # DB:RESERV
 ## Table:RESERV
 Field | Type
