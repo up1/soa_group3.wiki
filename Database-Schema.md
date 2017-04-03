@@ -41,13 +41,13 @@ floor| varchar(45)
 ## Table:RESERV
 Field | Type
 --- | ---
-reserv_id | int
-reserv_user| varchar
-reserv_field_id| int
-reserv_ex_id| int
-reserv_time| int
+reserv_id | int(11)
+reserv_user| varchar(100)
+reserv_field_id| int(11)
+reserv_ex_id| int(11)
+reserv_time| int(11)
 reserv_date| date
-reserv_status| varchar
+reserv_status| varchar(45)
 
 # File Storage:Picture
 Field | Type
