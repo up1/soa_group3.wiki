@@ -2,14 +2,14 @@
 ##  Table:USERS
 Field | Type
 --- | ---
-**user_id** | int
-user_fullname| varchar
-user_email|varchar
-user_address| varchar
-user_picture| varchar
-username| varchar
-password| varchar
-role| enum
+**user_id** | int(11)
+user_fullname| varchar(100)
+user_email|varchar(100)
+user_address| varchar(200)
+user_picture| varchar(100)
+username| varchar(100)
+password| varchar(100)
+role| enum(...)
 
 # DB:FIELD
 ## Table:FIELD
