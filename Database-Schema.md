@@ -15,18 +15,18 @@ role| enum(...)
 ## Table:FIELD
 Field | Type
 --- | ---
-**field_id** | int
-field_name| varchar
-tel| varchar
-price_range| varchar
-location| varchar
-email| varchar
-website| varchar
-detail| varchar
-image| varchar
+**field_id** | int(11)
+field_name| varchar(300)
+tel| varchar(200)
+price_range| varchar(45)
+location| varchar(500)
+email| varchar(45)
+website| varchar(45)
+detail| varchar(400)
+image| varchar(400)
 start_time| datetime
 end_time| datetime
-username| varchar
+username| varchar(100)
 ## Table:FIELD_EXTEND
 Field | Type
 --- | ---
