@@ -1,4 +1,5 @@
 # DB:USER
+![](https://cloud.githubusercontent.com/assets/25024345/24621405/8c7a72aa-18cb-11e7-9c2f-f6ff7ede80b1.PNG)
 ##  Table:USERS
 Field | Type
 --- | ---
@@ -9,9 +10,10 @@ user_address| varchar(200)
 user_picture| varchar(100)
 username| varchar(100)
 password| varchar(100)
-role| enum(...)
+role| enum('user','manager','admin')
 
 # DB:FIELD
+![](https://cloud.githubusercontent.com/assets/25024345/24621409/8fc55a56-18cb-11e7-8c39-83f3514ad8a0.PNG)
 ## Table:FIELD
 Field | Type
 --- | ---
@@ -38,6 +40,7 @@ image| varchar(400)
 size| varchar(45)
 floor| varchar(45)
 # DB:RESERV
+![](https://cloud.githubusercontent.com/assets/25024345/24621416/94bc263e-18cb-11e7-8fe0-932269579ed0.PNG)
 ## Table:RESERV
 Field | Type
 --- | ---
