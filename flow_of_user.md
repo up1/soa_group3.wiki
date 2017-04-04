@@ -54,6 +54,80 @@ Response
 }
 ```
 
+# Manage Account
+![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/5_User_manage.jpg)
+
+* ## user-detail api
+
+```GET /user/{id}```
+
+Request
+
+```javascript
+{
+    "user_id": 1
+}
+```
+
+Response
+
+```javascript
+{
+  "user_id": 1,
+  "fullname": "TestUser",
+  "email": "user@test.com",
+  "address": "address1",
+  "picture": "Tc/f/d/s",
+  "username": "username",
+  "password": "username",
+  "role": "user"
+}
+```
+
+* ## update-profile api
+
+```put /user/{id}/update```
+
+Request
+
+```javascript
+
+{
+    "user_id"=1,
+    "user_fullname":"test case",
+    "user_email":"Test@mail",
+    "user_address":"test 20001",
+    "user_picture":"C:\image",
+    "password":"teeeAe123"
+}
+```
+
+Response : status 200 OK
+
+```javascript
+{
+}
+```
+
+* ## delete-user api
+
+```put /user/{id}/delete```
+
+Request
+
+```javascript
+{
+    "user_id":1
+}
+```
+
+Response : status 200 OK
+
+```javascript
+{}
+```
+
+
 # View Field and Book Field
 ![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/2_User_view_book.jpg)
 
@@ -400,75 +474,3 @@ Response
 ]
 ```
 
-# Manage Account
-![](https://github.com/up1/soa_group3/blob/master/image/user_blueprint/5_User_manage.jpg)
-
-* ## user-detail api
-
-```GET /user/{id}```
-
-Request
-
-```javascript
-{
-    "user_id": 1
-}
-```
-
-Response
-
-```javascript
-{
-  "user_id": 1,
-  "fullname": "TestUser",
-  "email": "user@test.com",
-  "address": "address1",
-  "picture": "Tc/f/d/s",
-  "username": "username",
-  "password": "username",
-  "role": "user"
-}
-```
-
-* ## update-profile api
-
-```put /user/{id}/update```
-
-Request
-
-```javascript
-
-{
-    "user_id"=1,
-    "user_fullname":"test case",
-    "user_email":"Test@mail",
-    "user_address":"test 20001",
-    "user_picture":"C:\image",
-    "password":"teeeAe123"
-}
-```
-
-Response : status 200 OK
-
-```javascript
-{
-}
-```
-
-* ## delete-user api
-
-```put /user/{id}/delete```
-
-Request
-
-```javascript
-{
-    "user_id":1
-}
-```
-
-Response : status 200 OK
-
-```javascript
-{}
-```
