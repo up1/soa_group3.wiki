@@ -99,7 +99,7 @@ Response
 
 * ## delete-user api
 
-```put /user/{id}/delete```
+```delete /user/{id}/delete```
 
 Request
 
@@ -178,7 +178,7 @@ Response
 
 * ## delete-field api
 
-```put /field/{field_id}/delete```
+```delete /field/{field_id}/delete```
 
 Request
 
