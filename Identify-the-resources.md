@@ -22,7 +22,6 @@ Resource|Method|Description
 --- | --- | ---
 /reserv | get | listของสนาม
 /reserv/{ID}| get | listของสนามที่userจอง
-/reserv/{ID}/history| get | listของสนามที่userเคยจอง
 /reserv/{FieldNo}/{ID}| post | สร้างการจองสนาม 
 /reserv/{FieldNo}/{ID}| put | แก้ไขการจองสนาม
 /reserv/{FieldNo}/{ID}| delete | ลบการจองสนาม
