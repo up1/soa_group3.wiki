@@ -2,3 +2,4 @@
 - [Flow of Manager](https://github.com/up1/soa_group3/wiki/flow_of_manager)
 - [Flow of Admin](https://github.com/up1/soa_group3/wiki/flow_of_admin)
 - [Database](https://github.com/up1/soa_group3/wiki/Database-Schema)
+- [Presentation](https://drive.google.com/file/d/0B3p3RZURfnFAVE8yVnI0dDhkdnM/view?usp=sharing)
