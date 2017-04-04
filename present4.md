@@ -1,3 +1,4 @@
 - [Flow of User](https://github.com/up1/soa_group3/wiki/flow_of_user)
 - [Flow of Manager](https://github.com/up1/soa_group3/wiki/flow_of_manager)
+- [Flow of Admin](https://github.com/up1/soa_group3/wiki/flow_of_admin)
 - [Database](https://github.com/up1/soa_group3/wiki/Database-Schema)
