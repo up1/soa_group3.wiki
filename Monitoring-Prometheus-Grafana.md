@@ -2,7 +2,19 @@
 
 2. ใส่ code dependency ไว่ที่ pom.xml
 
+>    <dependency>
+>        <groupId>com.moelholm</groupId>
+>        <artifactId>prometheus-spring-boot-starter</artifactId>
+>        <version>1.0.1</version>
+>    </dependency>
+
+
    ![capture](https://cloud.githubusercontent.com/assets/25024434/25098374/7c63d976-23d2-11e7-9a96-960e562bde99.PNG)
+   <dependency>
+       <groupId>com.moelholm</groupId>
+       <artifactId>prometheus-spring-boot-starter</artifactId>
+       <version>1.0.1</version>
+   </dependency>
 
 3. เปิดไฟล์ prometheus.yml ในโฟลเดอร์ที่แตกไว้ แล้วใส่ code นี้ไป (เว้นวรรคตามจุดให้เป๊ะ)
 
