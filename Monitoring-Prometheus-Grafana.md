@@ -28,3 +28,8 @@
 5. เปิดไฟล์ grafana --> bin แล้วรันไฟล์ grafana-server.exe
 
 6.เข้า http://localhost:3000/  ใส่ user: admin      password:  admin
+
+
+7. กด add data
+
+![capture](https://cloud.githubusercontent.com/assets/25024434/25099085/295de5f2-23d5-11e7-8f59-fc706c3d804f.PNG)
