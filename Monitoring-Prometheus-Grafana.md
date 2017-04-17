@@ -1,0 +1,9 @@
+1. โหลด zip จาก [Prometheus](https://github.com/prometheus/prometheus/releases/download/v1.6.0/prometheus-1.6.0.windows-amd64.tar.gz) แล้วแตกไฟล์
+
+2. ใส่ code dependency ไว่ที่ pom.xml
+
+   ![capture](https://cloud.githubusercontent.com/assets/25024434/25098374/7c63d976-23d2-11e7-9a96-960e562bde99.PNG)
+
+3. เปิดไฟล์ prometheus.yml ในโฟลเดอร์ที่แตกไว้ แล้วใส่ code นี้ไป (เว้นวรรคตามจุดให้เป๊ะ)
+
+   ![capture](https://cloud.githubusercontent.com/assets/25024434/25098174/c16b0414-23d1-11e7-9ebd-9430d68042f1.PNG)
