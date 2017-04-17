@@ -35,6 +35,18 @@
 
 ![capture](https://cloud.githubusercontent.com/assets/25024434/25099085/295de5f2-23d5-11e7-8f59-fc706c3d804f.PNG)
 
-8 ใส่ข้อมูลกันไป
+8 ใส่ข้อมูลกันไป แล้วกด save
 
 ![capture](https://cloud.githubusercontent.com/assets/25024434/25099466/90ccae02-23d6-11e7-96ff-b977a66008d3.PNG)
+
+9. กลับไปที่หน้า Home Dashboard แล้วเลือก new dashboard
+
+![capture](https://cloud.githubusercontent.com/assets/25024434/25099944/7ec40b7c-23d8-11e7-95aa-a49738bb1a36.PNG)
+
+10. กดที่ Graph
+
+![capture](https://cloud.githubusercontent.com/assets/25024434/25100025/cd5d8876-23d8-11e7-9746-defc81e69b98.PNG)
+
+11.กดที่ Panel Title
+
+![capture](https://cloud.githubusercontent.com/assets/25024434/25100069/fd915298-23d8-11e7-92fc-6caea58beb06.PNG)
