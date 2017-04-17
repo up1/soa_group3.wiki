@@ -47,6 +47,10 @@
 
 ![capture](https://cloud.githubusercontent.com/assets/25024434/25100025/cd5d8876-23d8-11e7-9746-defc81e69b98.PNG)
 
-11.กดที่ Panel Title
+11.กดที่ Panel Title แล้วเลือก edit
 
 ![capture](https://cloud.githubusercontent.com/assets/25024434/25100069/fd915298-23d8-11e7-92fc-6caea58beb06.PNG)
+
+12.ในช่อง metrixs ก้ให้ไปเลือก data panel source ให้เลือกเป็นตัวที่เราสร้างไว้ ส่วนในช่อง Qeury ก็คือ ช่องที่เราดูจะค่ากราฟ ที่เลือกมากจาก prometheus
+
+![capture](https://cloud.githubusercontent.com/assets/25024434/25100257/9b05db48-23d9-11e7-8b17-7207c4255fac.PNG)
