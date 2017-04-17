@@ -29,7 +29,8 @@
 
 6.เข้า http://localhost:3000/  ใส่ user: admin      password:  admin
 
+![capture](https://cloud.githubusercontent.com/assets/25024434/25099190/76f3cbf6-23d5-11e7-9dbe-338da05ccfbc.PNG)
 
-7. กด add data
+7. กด add data source
 
 ![capture](https://cloud.githubusercontent.com/assets/25024434/25099085/295de5f2-23d5-11e7-8f59-fc706c3d804f.PNG)
