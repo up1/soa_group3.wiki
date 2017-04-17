@@ -37,3 +37,5 @@ Set Java Complier and Maven in one-click [Download](https://raw.githubuserconten
 - [Database Schema](https://github.com/up1/soa_group3/wiki/Database-Schema)
 - [Presentation](https://drive.google.com/file/d/0B509PwHNqLt-d1c1cENqaUQwZEE/view?usp=sharing)
 - [Prototype](https://marvelapp.com/20g8d50)
+
+[Monitoring Prometheus Grafana](https://github.com/up1/soa_group3/wiki/Monitoring-Prometheus-Grafana)
