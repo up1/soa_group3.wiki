@@ -10,12 +10,14 @@
 
 
    ![capture](https://cloud.githubusercontent.com/assets/25024434/25098374/7c63d976-23d2-11e7-9a96-960e562bde99.PNG)
-   <dependency>
-       <groupId>com.moelholm</groupId>
-       <artifactId>prometheus-spring-boot-starter</artifactId>
-       <version>1.0.1</version>
-   </dependency>
 
 3. เปิดไฟล์ prometheus.yml ในโฟลเดอร์ที่แตกไว้ แล้วใส่ code นี้ไป (เว้นวรรคตามจุดให้เป๊ะ)
+
+> scrape_configs:  
+>    - job_name: 'product-service'  
+>     scrape_interval: 5s  
+>     metrics_path: '/prometheus'  
+>     static_configs:  
+>      - targets: ['localhost:9004']
 
    ![capture](https://cloud.githubusercontent.com/assets/25024434/25098174/c16b0414-23d1-11e7-9ebd-9430d68042f1.PNG)
