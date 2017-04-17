@@ -34,3 +34,7 @@
 7. กด add data source
 
 ![capture](https://cloud.githubusercontent.com/assets/25024434/25099085/295de5f2-23d5-11e7-8f59-fc706c3d804f.PNG)
+
+8 ใส่ข้อมูลกันไป
+
+![capture](https://cloud.githubusercontent.com/assets/25024434/25099466/90ccae02-23d6-11e7-96ff-b977a66008d3.PNG)
