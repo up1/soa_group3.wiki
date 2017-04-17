@@ -21,3 +21,10 @@
 >      \- targets: ['localhost:9004']
 
    ![capture](https://cloud.githubusercontent.com/assets/25024434/25098174/c16b0414-23d1-11e7-9ebd-9430d68042f1.PNG)
+
+
+4. โหลด [Grafana](https://s3-us-west-2.amazonaws.com/grafana-releases/release/grafana-4.2.0.windows-x64.zip) แล้วแตกไฟล์
+
+5. เปิดไฟล์ grafana --> bin แล้วรันไฟล์ grafana-server.exe
+
+6.เข้า http://localhost:3000/  ใส่ user: admin      password:  admin
